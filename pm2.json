@@ -1,0 +1,10 @@
+{
+  "apps": [
+    {
+      "name": "ASTRA GENIE BOT (APIS)",
+      "script": "npm",
+      "args": "start",
+      "node_args": ""
+    }
+  ]
+}
